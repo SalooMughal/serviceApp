@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Subscriptions</string>
+    
+    <!-- Content Descriptions -->
+    <string name="close_button">Close</string>
+    <string name="add_service_icon">Add Service</string>
+    <string name="dropdown_icon">Dropdown</string>
+    
+    <!-- Header -->
+    <string name="create_subscription">Create Subscription</string>
+    <string name="save">Save</string>
+    
+    <!-- Service Selection -->
+    <string name="choose_service">Choose a service</string>
+    <string name="default_amount">$0</string>
+    
+    <!-- Subscription Details -->
+    <string name="name_label">Name</string>
+    <string name="amount_label">Amount</string>
+    <string name="category_label">Category</string>
+    <string name="category_subscription">Subscription</string>
+    
+    <!-- Schedule and Status -->
+    <string name="start_date_label">Start Date</string>
+    <string name="start_date_value">Apr 12, 2025</string>
+    <string name="frequency_label">Frequency</string>
+    <string name="frequency_value">Weekly</string>
+    <string name="active_label">Active</string>
+</resources>

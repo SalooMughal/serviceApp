@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    
+    <!-- Red circle background -->
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M24,24m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0"/>
+    
+    <!-- White play button triangle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,16l10,8l-10,8z"/>
+    
+    <!-- White musical note -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,20h2v6c0,1 -1,2 -2,2s-2,-1 -2,-2s1,-2 2,-2z"/>
+</vector>
+

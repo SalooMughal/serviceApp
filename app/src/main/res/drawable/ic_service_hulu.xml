@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    
+    <!-- Black circle background -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M24,24m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0"/>
+    
+    <!-- Green "hulu" text -->
+    <path
+        android:fillColor="#3DBB3D"
+        android:pathData="M15,18h2v8c0,1 0.5,2 2,2s2,-1 2,-2v-8h2v8c0,2 -1.5,3.5 -4,3.5s-4,-1.5 -4,-3.5z"/>
+    <path
+        android:fillColor="#3DBB3D"
+        android:pathData="M23,14h2v15h-2z"/>
+    <path
+        android:fillColor="#3DBB3D"
+        android:pathData="M27,18h2v8c0,1 0.5,2 2,2s2,-1 2,-2v-8h2v8c0,2 -1.5,3.5 -4,3.5s-4,-1.5 -4,-3.5z"/>
+</vector>
+
